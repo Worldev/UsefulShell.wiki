@@ -1,2 +1,1 @@
-Welcome to the UsefulShell wiki!
-Here you will find the docs
+The UsefulShell is a different shell: it can make things to be useful: search on the internet, calculate, browse ftp servers, and display help for many things.
