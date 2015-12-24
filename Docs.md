@@ -71,4 +71,4 @@ search/busca/cerca
                 
 usefulshell logo/UsefulShell Logo/UsefulShell logo
             
-web browser/browse/navega
+web/browser/browse/navega
