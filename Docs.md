@@ -20,3 +20,8 @@ After installing python, clone the UsefulShell project:
 `git clone https://github.com/Worldev/UsefulShell`
 
 Or directly download the [.tar.gz file](https://github.com/Worlev/UsefulShell/archive/master.tar.gz) or the [.zip file](https://github.com/Worlev/UsefulShell/archive/master.zip).
+
+##Running the UsefulShell
+Make sure you are in the UsefulShell directory
+
+Open your terminal and type: `python3 shell.py` 
