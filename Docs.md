@@ -25,3 +25,50 @@ Or directly download the [.tar.gz file](https://github.com/Worlev/UsefulShell/ar
 Make sure you are in the UsefulShell directory
 
 Open your terminal and type: `python3 shell.py` 
+
+##Commands
+print/show/echo/mostra/ensenya
+
+stop/exit/finish/end/final/fi/acabar/bye
+
+docs
+
+ftp
+
+feina/work
+
+mirar correu/see mail
+            
+ajuda/help
+  
++-*/
+
+clear                   
+           
+lang/idioma/language
+
+canviar llengua/canviar idioma/change language
+
+zen python/Zen Python
+
+ping
+            
+http server
+                
+history/historial
+                
+encrypt/encripta/encode
+
+decrypt/desencripta/decode
+
+delete history/esborrar historial/clear history
+
+registrar classe/register class
+
+registrar classes/register classes
+
+search/busca/cerca
+                
+usefulshell logo/UsefulShell Logo/UsefulShell logo
+            
+web browser/browse/navega
