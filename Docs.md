@@ -50,3 +50,4 @@ Open your terminal and type: `python3 shell.py`
 * `search`/`busca`/`cerca`: searches a query using Google                
 * `usefulshell logo`: displays the UsefulShell logo
 * `web`/`browser`/`browse`/`navega`: opens the website you want
+* And all the other commands of the OS terminal (Linux: e.g. apt-get, ssh, etc. || Windows: tree, etc.)
