@@ -49,4 +49,4 @@ Open your terminal and type: `python3 shell.py`
 * `registrar classes`/`register classes`: registers indefinitely groups in text files
 * `search`/`busca`/`cerca`: searches a query using Google                
 * `usefulshell logo`: displays the UsefulShell logo
-* `web`/`browser/`browse`/`navega`: opens the website you want
+* `web`/`browser`/`browse`/`navega`: opens the website you want
