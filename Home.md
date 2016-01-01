@@ -4,5 +4,5 @@ The UsefulShell is a different shell: it can make things to be useful: search on
 
 [v1.0 zip](https://github.com/Worldev/UsefulShell/archive/v1.0.zip) or the [v1.0 tar.gz](https://github.com/Worldev/UsefulShell/archive/v1.0.tar.gz).
 
-##Download the developing branch:
+##Download the development branch:
 [zip](https://github.com/Worldev/UsefulShell/archive/master.zip) or [tar.gz](https://github.com/Worldev/UsefulShell/archive/master.tar.gz)
