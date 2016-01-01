@@ -41,7 +41,7 @@ Open your terminal and type: `python3 shell.py`
 * `zen python`: displays the Zen of Python by Tim Peters
 * `ping`: Pings a website to see if it's up or down            
 * `http server`: opens a port in your localhost                
-* `history`/`historialv: shows the log file                
+* `history`/`historial`: shows the log file                
 * `encrypt`/`encripta`/`encode`: encodes a message in base64
 * `decrypt`/`desencripta`/`decode`: decodes a message in base64
 * `delete history`/`esborrar historial`/`clear history`: deletes the content of the log file
