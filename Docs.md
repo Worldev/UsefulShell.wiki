@@ -30,7 +30,7 @@ Open your terminal and type: `python3 shell.py`
 * print/show/echo/mostra/ensenya: Prints to screen 
 * stop/exit/finish/end/final/fi/acabar/bye/quit: Exits the shell
 * docs: opens this page
-* ftp: connects to an ftp server. Syntax: ftp <host> <port> <user> <password> <-- Visible but not saved in the log.
+* ftp: connects to an ftp server. Syntax: ftp host port user password <-- Visible but not saved in the log.
 * feina/work: Asks you for an url, then you can save it and opens the webpage every time you execute the command
 * mirar correu/see mail
 * ajuda/help
