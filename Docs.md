@@ -5,7 +5,7 @@ The prerequisite is having Python 3.5. To install it, type:
 
 `wget https://www.python.org/ftp/python/3.5.1/Python-3.5.1.tgz`
 
-`tar -xvzf Python-3.5.1`
+`tar -xvzf Python-3.5.1.tgz`
 
 `cd Python-3.5.1`
 
